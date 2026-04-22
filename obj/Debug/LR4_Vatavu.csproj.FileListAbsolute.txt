@@ -1,0 +1,16 @@
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\bin\Debug\LR4_Gorevoy_Rent_Mall.exe.config
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\bin\Debug\LR4_Gorevoy_Rent_Mall.exe
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\bin\Debug\LR4_Gorevoy_Rent_Mall.pdb
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\bin\Debug\EntityFramework.dll
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\bin\Debug\EntityFramework.xml
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\obj\Debug\LR4_Vatavu.csproj.AssemblyReference.cache
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\obj\Debug\LR4_Gorevoy_Rent_Mall.exe.config
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\obj\Debug\LR4_Vatavu.Form1.resources
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\obj\Debug\LR4_Gorevoy_Rent_Mall.Properties.Resources.resources
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\obj\Debug\LR4_Vatavu.csproj.GenerateResource.cache
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\obj\Debug\LR4_Vatavu.csproj.CoreCompileInputs.cache
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\obj\Debug\LR4_Vatavu.csproj.Up2Date
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\obj\Debug\LR4_Gorevoy_Rent_Mall.exe
+C:\Users\stepNote\Downloads\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall-master\LR4_Gorevoy_Rent_Mall\obj\Debug\LR4_Gorevoy_Rent_Mall.pdb
